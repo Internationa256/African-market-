@@ -1,0 +1,621 @@
+:host {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+}
+.column-layout {
+  display: flex;
+  flex-direction: column;
+}
+.layout-home-placeholder {
+  background-color: var(--ig-surface-50);
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout {
+  display: flex;
+}
+.row-layout_1 {
+  justify-content: center;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 0;
+  position: relative;
+  padding: 48px 32px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.column-layout_1 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 32px;
+  position: relative;
+  width: 100%;
+  min-width: 100%;
+  max-width: 1200px;
+  flex-grow: 1;
+  flex-basis: 0;
+}
+.hero-value-proposition {
+  background-color: var(--ig-surface-50);
+  border-color: var(--ig-gray-200);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 32px;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_2 {
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 20px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+  flex-basis: 460px;
+}
+.row-layout_2 {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_3 {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 12px 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_4 {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_5 {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 4px 6px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_6 {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px 12px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.client-trust-badges {
+  background-color: var(--ig-surface-100);
+  border-color: var(--ig-gray-200);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_7 {
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.core-workflows-spotlight {
+  background-color: var(--ig-surface-50);
+  border-color: var(--ig-gray-200);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_3 {
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_8 {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 20px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.single-sign-on-sso {
+  --background: var(--ig-surface-50);
+  --outline-color: var(--ig-gray-200);
+  min-width: 280px;
+  flex-grow: 1;
+  flex-basis: 300px;
+}
+.column-layout_4 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 12px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.row-layout_9 {
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 4px 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.platform-telemetry-metrics {
+  background-color: var(--ig-surface-100);
+  border-color: var(--ig-gray-200);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 24px;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_10 {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.column-layout_5 {
+  justify-content: flex-start;
+  align-items: flex-start;
+  align-content: flex-start;
+  gap: 4px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_11 {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.card {
+  --background: var(--ig-surface-50);
+  --outline-color: var(--ig-gray-200);
+  min-width: 220px;
+  flex-grow: 1;
+  flex-basis: 240px;
+}
+.column-layout_6 {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.row-layout_12 {
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 0 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.conversion-call-to-action {
+  background-color: var(--ig-surface-50);
+  border-color: var(--ig-gray-200);
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 20px;
+  position: relative;
+  padding: 24px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.row-layout_13 {
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 12px 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.testimonials-metadata-row {
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 4px 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.client-testimonials-carousel {
+  position: relative;
+  width: 100%;
+  min-width: 100%;
+  min-height: 300px;
+  max-width: 100%;
+  flex-grow: 1;
+  flex-shrink: 0;
+}
+.slide-row-fintech {
+  justify-content: center;
+  align-items: center;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  padding: 8px;
+  min-width: 50px;
+  min-height: 50px;
+  flex-grow: 1;
+}
+.sarah-jenkins-testimonial-card {
+  --background: var(--ig-surface-50);
+  --outline-color: var(--ig-gray-200);
+  --border-radius: 12px;
+  min-width: 280px;
+  max-width: 880px;
+  flex-grow: 1;
+}
+.card-content-jenkins {
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 16px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+}
+.header-row-jenkins {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px 12px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.badges-row-jenkins {
+  justify-content: flex-end;
+  align-items: center;
+  align-content: flex-start;
+  gap: 4px 8px;
+  position: relative;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.metrics-row-jenkins {
+  border-color: var(--ig-gray-200);
+  border-width: 1px 0px 0px;
+  border-style: solid;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  align-content: flex-start;
+  gap: 8px 16px;
+  position: relative;
+  padding: 12px 0 0;
+  min-width: 50px;
+  min-height: 50px;
+  flex-shrink: 0;
+}
+.group {
+  align-items: flex-start;
+}
+.enterprise-platform-20 {
+  width: max-content;
+  height: max-content;
+}
+.automated-integrations-single-sign-on {
+  color: var(--ig-primary-700);
+  height: max-content;
+  min-width: min-content;
+}
+.content {
+  color: var(--ig-gray-900);
+  height: max-content;
+  min-width: min-content;
+}
+.text {
+  color: var(--ig-gray-700);
+  height: max-content;
+  min-width: min-content;
+}
+.icon {
+  color: var(--ig-primary-600-contrast);
+}
+.icon_1 {
+  color: var(--ig-primary-700);
+}
+.icon_2 {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-success-500);
+}
+.chip {
+  width: max-content;
+  height: max-content;
+}
+.icon_3 {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+}
+.image {
+  object-fit: cover;
+  border-radius: 8px;
+  height: 360px;
+  min-width: 320px;
+  min-height: 360px;
+  max-height: 360px;
+  flex-grow: 1;
+  flex-basis: 420px;
+}
+.title_1 {
+  text-align: center;
+  color: var(--ig-gray-700);
+  height: max-content;
+  min-width: min-content;
+}
+.image_1 {
+  object-fit: contain;
+  width: 100%;
+  height: 80px;
+  min-width: 100%;
+  min-height: 80px;
+  max-width: 100%;
+  max-height: 80px;
+  flex-shrink: 0;
+}
+.soc-2-type-ii-certified {
+  --ig-size: var(--ig-size-small);
+  width: max-content;
+  height: max-content;
+}
+.icon_4 {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-gray-700);
+}
+.avatar {
+  --igx-avatar-background: var(--ig-primary-100);
+}
+.icon_5 {
+  color: var(--ig-primary-100-contrast);
+}
+.text_1 {
+  color: var(--ig-gray-800);
+  height: max-content;
+  min-width: min-content;
+}
+.avatar_1 {
+  --igx-avatar-background: var(--ig-secondary-100);
+}
+.icon_6 {
+  color: var(--ig-secondary-100-contrast);
+}
+.avatar_2 {
+  --igx-avatar-background: var(--ig-warn-100);
+}
+.icon_7 {
+  color: var(--ig-warn-100-contrast);
+}
+.icon_8 {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+  color: var(--ig-success-500);
+}
+.icon_9 {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+  color: var(--ig-primary-500);
+}
+.icon_10 {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+  color: var(--ig-secondary-500);
+}
+.icon_11 {
+  --size: 24px;
+  font-size: 24px;
+  width: 24px;
+  height: 24px;
+  color: var(--ig-warn-500);
+}
+.title {
+  text-align: center;
+  color: var(--ig-gray-900);
+  height: max-content;
+  min-width: min-content;
+}
+.sarah-jenkins-avatar {
+  --ig-size: var(--ig-size-medium);
+  --igx-avatar-background: transparent;
+}
+.image_2 {
+  object-fit: contain;
+  width: 120px;
+  height: 32px;
+  min-width: 120px;
+  min-height: 32px;
+  max-width: 120px;
+  max-height: 32px;
+  flex-shrink: 0;
+}
+.lock-icon {
+  --size: 18px;
+  font-size: 18px;
+  width: 18px;
+  height: 18px;
+  color: var(--ig-primary-600);
+}
+.text_2 {
+  height: max-content;
+  min-width: min-content;
+}
+.image_3 {
+  object-fit: cover;
+  width: 100%;
+  height: 360px;
+  min-width: 100%;
+  min-height: 360px;
+  max-width: 100%;
+  max-height: 360px;
+  flex-shrink: 0;
+}
+.avatar_3::part(base) {
+  --igx-avatar-color: var(--ig-primary-100-contrast);
+}
+.avatar_1_1::part(base) {
+  --igx-avatar-color: var(--ig-secondary-100-contrast);
+}
+.avatar_2_1::part(base) {
+  --igx-avatar-color: var(--ig-warn-100-contrast);
+}
+.fintech-testimonial-slide {
+  background-color: transparent;
+  justify-content: flex-start;
+  align-items: stretch;
+  align-content: flex-start;
+  gap: 20px;
+}
+.start-free-trial {
+  --foreground: var(--ig-primary-600-contrast);
+  --background: var(--ig-primary-600);
+  --ig-size: var(--ig-size-large);
+  height: max-content;
+  flex-shrink: 0;
+}
+.book-live-demo {
+  --foreground: var(--ig-primary-700);
+  --border-color: var(--ig-primary-600);
+  --ig-size: var(--ig-size-large);
+  height: max-content;
+  flex-shrink: 0;
+}
+.explore-identity {
+  --foreground: var(--ig-primary-700);
+  --ig-size: var(--ig-size-medium);
+  height: max-content;
+}
+.rating-jenkins {
+  --ig-size: var(--ig-size-medium);
+  width: max-content;
+  height: max-content;
+}

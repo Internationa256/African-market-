@@ -1,0 +1,27 @@
+<igx-navbar class="top-navigation-bar">
+  <igx-navbar-title class="navbar-content">
+    <div class="row-layout nav-brand-group">
+      <igx-icon class="nav-brand-icon">
+        apps
+      </igx-icon>
+      <h6 class="nav-brand-title">
+        Platform
+      </h6>
+    </div>
+    <button igxButton="flat" type="button" [routerLink]="[`/home`]" class="nav-btn-home">
+      Home
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="[`/features`]" class="nav-btn-home">
+      Features
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="[`/pricing`]" class="nav-btn-home">
+      Pricing
+    </button>
+    <button igxButton="flat" type="button" [routerLink]="[`/contact`]" class="nav-btn-home">
+      Contact
+    </button>
+  </igx-navbar-title>
+</igx-navbar>
+<div class="main-view-container">
+  <router-outlet></router-outlet>
+</div>

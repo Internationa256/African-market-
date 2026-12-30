@@ -1,0 +1,558 @@
+<div class="column-layout layout-contact-placeholder">
+  <div class="row-layout row-layout_1">
+    <div class="column-layout column-layout_1">
+      <div class="column-layout inquiry-scope-banner">
+        <div class="row-layout row-layout_2">
+          <div class="column-layout column-layout_2">
+            <div class="row-layout row-layout_3">
+              <igx-chip class="hour-technical-response-sla">
+                <igx-prefix>
+                  <igx-icon class="icon">
+                    verified
+                  </igx-icon>
+                </igx-prefix>
+                2-Hour Technical Response SLA
+              </igx-chip>
+              <igx-chip class="hour-technical-response-sla">
+                <igx-prefix>
+                  <igx-icon class="icon_1">
+                    workspace_premium
+                  </igx-icon>
+                </igx-prefix>
+                Enterprise Plan Architecture
+              </igx-chip>
+            </div>
+            <h3 class="content">
+              Request a Customized Live Demo &amp; Technical Review
+            </h3>
+            <p class="text">
+              Engage directly with our enterprise solutions architects. We tailor interactive demonstrations around your exact Seat Count, Single Sign-On requirements, and custom API Access workflows.
+            </p>
+          </div>
+          <div class="row-layout row-layout_4">
+            <button igxButton="contained" type="button" (click)="instantEnterpriseCalendarBooking.toggle()" class="instant-calendar-booking">
+              <igx-icon class="icon_2">
+                calendar_today
+              </igx-icon>
+              <span>Instant Calendar Booking</span>
+            </button>
+          </div>
+        </div>
+        <div class="row-layout row-layout_5">
+          <igx-card class="hour-response-sla">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="rounded" class="avatar avatar_4">
+                  <igx-icon class="icon_3">
+                    schedule
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                2-Hour Response SLA
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Dedicated sales engineer review
+              </h5>
+            </igx-card-header>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="hour-response-sla">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="rounded" class="avatar_1 avatar_1_1">
+                  <igx-icon class="icon_4">
+                    science
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Proof of Concept Sandbox
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                14-day full staging environment
+              </h5>
+            </igx-card-header>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="hour-response-sla">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="rounded" class="avatar_2 avatar_2_1">
+                  <igx-icon class="icon_5">
+                    security
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                99.99% Uptime SLA
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                SOC 2 Type II &amp; HIPAA certified
+              </h5>
+            </igx-card-header>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+      <div class="column-layout demonstration-request-form">
+        <div class="column-layout column-layout_3">
+          <h5 class="content">
+            Tailor Your Technical Session
+          </h5>
+          <p class="ig-typography__body-2 text">
+            Submit your organization profile to unlock tailored benchmarks, architectural blueprints, and annual discount projections.
+          </p>
+        </div>
+        <div class="row-layout row-layout_6">
+          <div class="column-layout column-layout_4">
+            <igx-input-group type="border" class="user-input">
+              <input type="text" [(ngModel)]="prospectFullName" placeholder="e.g. Jordan Vance" required="true" igxInput #igxInput="igxInput" />
+              <label igxLabel>Full Name</label>
+              @if (!igxInput.isValid && igxInput.nativeElement.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <igx-input-group type="border" class="user-input">
+              <input type="email" [(ngModel)]="corporateWorkEmail" placeholder="jordan.vance@enterprise.com" required="true" igxInput #igxInput1="igxInput" />
+              <label igxLabel>Corporate Work Email</label>
+              @if (!igxInput1.isValid && igxInput1.nativeElement.validity.valueMissing) {
+                <igx-hint>This field is required</igx-hint>
+              }
+            </igx-input-group>
+            <div class="row-layout row-layout_7">
+              <igx-select type="border" placeholder="Select seat bracket" [(ngModel)]="expectedTeamScale" required="true" class="expected-team-scale">
+                <igx-select-item value="1-10 members">
+                  1-10 members
+                </igx-select-item>
+                <igx-select-item value="11-50 members">
+                  11-50 members
+                </igx-select-item>
+                <igx-select-item value="51-200 members">
+                  51-200 members
+                </igx-select-item>
+                <igx-select-item value="201-1000 members">
+                  201-1000 members
+                </igx-select-item>
+                <igx-select-item value="1000+ members">
+                  1000+ members
+                </igx-select-item>
+                <label igxLabel>Expected Team Scale</label>
+              </igx-select>
+              <igx-select type="border" placeholder="Select rollout horizon" [(ngModel)]="implementationTimeline" required="true" class="expected-team-scale">
+                <igx-select-item value="Immediate (< 1 month)">
+                  Immediate (&lt; 1 month)
+                </igx-select-item>
+                <igx-select-item value="1-3 months">
+                  1-3 months
+                </igx-select-item>
+                <igx-select-item value="3-6 months">
+                  3-6 months
+                </igx-select-item>
+                <igx-select-item value="Exploring for next year">
+                  Exploring for next year
+                </igx-select-item>
+                <label igxLabel>Implementation Timeline</label>
+              </igx-select>
+            </div>
+            <div class="column-layout column-layout_5">
+              <igx-checkbox labelPosition="after" [(ngModel)]="requestMutualNda" class="checkbox">
+                Request Mutual NDA Prior to Technical Review
+              </igx-checkbox>
+              <igx-input-group type="border" class="user-input">
+                <input type="text" [(ngModel)]="specializedSecurityRequirements" placeholder="e.g. FedRAMP Moderate, BAA, Custom Data Sovereignty, SAML SSO" igxInput />
+                <label igxLabel>Specialized Security Requirements</label>
+              </igx-input-group>
+              <p class="ig-typography__caption text">
+                Checking mutual NDA unlocks custom compliance field entry for automated legal counterparty dispatch.
+              </p>
+            </div>
+            <div class="row-layout row-layout_8">
+              <button igxButton="contained" type="button" (click)="snackbar.toggle()" class="instant-calendar-booking">
+                <igx-icon class="icon_2">
+                  send
+                </igx-icon>
+                <span>Submit Demo Request</span>
+              </button>
+              <button igxButton="outlined" type="button" (click)="requestMutualNda = false" class="clear-inquiry">
+                <igx-icon class="icon_6">
+                  refresh
+                </igx-icon>
+                <span>Clear Inquiry</span>
+              </button>
+            </div>
+          </div>
+          <div class="column-layout column-layout_6">
+            <igx-card class="inquiry-verification-summary">
+              <igx-card-header>
+                <div igxCardThumbnail>
+                  <igx-avatar shape="rounded" class="avatar avatar_5">
+                    <igx-icon class="icon_3">
+                      assignment_turned_in
+                    </igx-icon>
+                  </igx-avatar>
+                </div>
+                <h3 igxCardHeaderTitle>
+                  Inquiry Verification Summary
+                </h3>
+                <h5 igxCardHeaderSubtitle>
+                  Live validation of your technical consultation profile
+                </h5>
+              </igx-card-header>
+              <igx-card-content>
+                <div class="column-layout column-layout_7">
+                  <div class="column-layout column-layout_8">
+                    <p class="ig-typography__caption text">
+                      PROSPECT NAME
+                    </p>
+                    <p class="ig-typography__body-2 content">
+                      {{ prospectFullName }}
+                    </p>
+                  </div>
+                  <div class="column-layout column-layout_8">
+                    <p class="ig-typography__caption text">
+                      CORPORATE WORK EMAIL
+                    </p>
+                    <p class="ig-typography__body-2 content">
+                      {{ corporateWorkEmail }}
+                    </p>
+                  </div>
+                  <div class="column-layout column-layout_8">
+                    <p class="ig-typography__caption text">
+                      EXPECTED TEAM SCALE
+                    </p>
+                    <p class="ig-typography__body-2 content">
+                      {{ expectedTeamScale }}
+                    </p>
+                  </div>
+                  <div class="column-layout column-layout_8">
+                    <p class="ig-typography__caption text">
+                      IMPLEMENTATION TIMELINE
+                    </p>
+                    <p class="ig-typography__body-2 content">
+                      {{ implementationTimeline }}
+                    </p>
+                  </div>
+                  <div class="column-layout column-layout_8">
+                    <p class="ig-typography__caption text">
+                      SPECIALIZED COMPLIANCE CRITERIA
+                    </p>
+                    <p class="ig-typography__body-2 content">
+                      {{ specializedSecurityRequirements }}
+                    </p>
+                  </div>
+                  <div class="row-layout row-layout_9">
+                    <igx-icon class="icon">
+                      info
+                    </igx-icon>
+                    <p class="ig-typography__caption text">
+                      Your configuration triggers automatic routing to our Tier 1 Solutions Engineering pool.
+                    </p>
+                  </div>
+                </div>
+              </igx-card-content>
+              <igx-card-actions>
+                <ng-container igxStart></ng-container>
+                <ng-container igxEnd></ng-container>
+              </igx-card-actions>
+            </igx-card>
+          </div>
+        </div>
+      </div>
+      <div class="column-layout global-headquarters-and-support">
+        <div class="column-layout column-layout_3">
+          <h5 class="content">
+            Global Executive Briefing Centers &amp; Advisory Hubs
+          </h5>
+          <p class="ig-typography__body-2 text">
+            Connect with regional technical teams across the Americas, EMEA, and APAC for on-site architectural reviews and contract governance.
+          </p>
+        </div>
+        <div class="row-layout row-layout_10">
+          <div class="column-layout column-layout_9">
+            <img src="/assets/modern-corporate-headquarters-90033e5c7082.png" alt="" class="image" />
+          </div>
+          <div class="column-layout column-layout_10">
+            <div class="row-layout row-layout_11">
+              <igx-avatar src="/assets/senior-enterprise-solutions-ar-e2beeaffd090.png" shape="circle" class="avatar_3"></igx-avatar>
+              <div class="column-layout column-layout_11">
+                <p class="ig-typography__subtitle-1 content">
+                  David Thorne, PE
+                </p>
+                <p class="ig-typography__caption principal-enterprise-solutions-architect">
+                  Principal Enterprise Solutions Architect
+                </p>
+                <p class="ig-typography__overline text">
+                  SSO, OIDC &amp; Hybrid Cloud Integration Lead
+                </p>
+              </div>
+            </div>
+            <p class="ig-typography__body-2 text">
+              "Every enterprise demo is an engineering conversation. We benchmark your data throughput, simulate failover tolerances, and review compliance frameworks before you write a single line of integration code."
+            </p>
+            <div class="row-layout row-layout_12">
+              <igx-chip class="hour-technical-response-sla">
+                <igx-prefix>
+                  <igx-icon class="icon_7">
+                    mail
+                  </igx-icon>
+                </igx-prefix>
+                architects&#64;platform.enterprise.io
+              </igx-chip>
+              <igx-chip class="hour-technical-response-sla">
+                <igx-prefix>
+                  <igx-icon class="icon_7">
+                    call
+                  </igx-icon>
+                </igx-prefix>
+                +1 (800) 555-0199
+              </igx-chip>
+            </div>
+          </div>
+        </div>
+        <div class="row-layout row-layout_13">
+          <igx-card class="san-francisco-hq">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="rounded" class="avatar avatar_6">
+                  <igx-icon class="icon_3">
+                    location_city
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                San Francisco HQ
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                Briefing Center &amp; Americas Support
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_12">
+                <p class="ig-typography__body-2 text">
+                  550 Howard Street, Suite 1200, San Francisco, CA 94105
+                </p>
+                <p class="ig-typography__caption text">
+                  Phone: +1 (415) 890-2400
+                </p>
+                <p class="ig-typography__caption principal-enterprise-solutions-architect">
+                  americas-sales&#64;platform.enterprise.io
+                </p>
+                <p class="ig-typography__caption text">
+                  Hours: Mon-Fri 08:00 - 18:00 PST
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="san-francisco-hq">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="rounded" class="avatar_1 avatar_1_2">
+                  <igx-icon class="icon_4">
+                    public
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                London Hub
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                EMEA Operations &amp; Client Services
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_12">
+                <p class="ig-typography__body-2 text">
+                  30 St Mary Axe, Level 22, London EC3A 8EP, United Kingdom
+                </p>
+                <p class="ig-typography__caption text">
+                  Phone: +44 20 7946 0912
+                </p>
+                <p class="ig-typography__caption principal-enterprise-solutions-architect">
+                  emea-sales&#64;platform.enterprise.io
+                </p>
+                <p class="ig-typography__caption text">
+                  Hours: Mon-Fri 08:30 - 17:30 GMT
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+          <igx-card class="san-francisco-hq">
+            <igx-card-header>
+              <div igxCardThumbnail>
+                <igx-avatar shape="rounded" class="avatar_2 avatar_2_2">
+                  <igx-icon class="icon_5">
+                    apartment
+                  </igx-icon>
+                </igx-avatar>
+              </div>
+              <h3 igxCardHeaderTitle>
+                Tokyo Hub
+              </h3>
+              <h5 igxCardHeaderSubtitle>
+                APAC Regional Headquarters
+              </h5>
+            </igx-card-header>
+            <igx-card-content>
+              <div class="column-layout column-layout_12">
+                <p class="ig-typography__body-2 text">
+                  Roppongi Hills Mori Tower 38F, 6-10-1 Roppongi, Minato-ku, Tokyo
+                </p>
+                <p class="ig-typography__caption text">
+                  Phone: +81 3 5555 0188
+                </p>
+                <p class="ig-typography__caption principal-enterprise-solutions-architect">
+                  apac-sales&#64;platform.enterprise.io
+                </p>
+                <p class="ig-typography__caption text">
+                  Hours: Mon-Fri 09:00 - 18:00 JST
+                </p>
+              </div>
+            </igx-card-content>
+            <igx-card-actions>
+              <ng-container igxStart></ng-container>
+              <ng-container igxEnd></ng-container>
+            </igx-card-actions>
+          </igx-card>
+        </div>
+      </div>
+      <div class="column-layout demonstration-expectations-accordion">
+        <div class="column-layout column-layout_3">
+          <h5 class="content">
+            Demonstration Agenda &amp; Preparation Guidelines
+          </h5>
+          <p class="ig-typography__body-2 text">
+            Understand the progression of your 45-minute architectural session and how our team validates platform fit.
+          </p>
+        </div>
+        <igx-accordion [singleBranchExpand]="true" class="accordion">
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_12">
+                <p class="ig-typography__body-2 text">
+                  We inspect your current tooling topology and map incoming webhooks, streaming ingestion, and API Access rate limits. You will observe how live telemetry flows through our distributed processing engine under peak concurrent load.
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>1. Architecture Deep Dive &amp; Core Platform Capabilities</igx-expansion-panel-title>
+              <igx-expansion-panel-description>20 Minutes • Led by Enterprise Solutions Engineering</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_12">
+                <p class="ig-typography__body-2 text">
+                  Experience hands-on setup of SAML 2.0 and OIDC integrations across Okta, Microsoft Entra ID, and PingFederate. We review just-in-time provisioning, automated SCIM lifecycle deactivation, and role-based policy enforcement.
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>2. Single Sign-On (SSO) &amp; Identity Access Federation</igx-expansion-panel-title>
+              <igx-expansion-panel-description>10 Minutes • Identity, RBAC, and Audit Logging</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_12">
+                <p class="ig-typography__body-2 text">
+                  Our compliance leads review SOC 2 Type II report summaries, ISO 27001 data isolation policies, and HIPAA Business Associate Agreements (BAA). We also establish contractual 99.99% Uptime SLA terms and multi-region failover tolerances.
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>3. Security Audits, Compliance BAA &amp; Uptime SLA Contract Terms</igx-expansion-panel-title>
+              <igx-expansion-panel-description>10 Minutes • Legal, Governance &amp; Disaster Recovery</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+          <igx-expansion-panel>
+            <igx-expansion-panel-body>
+              <div class="column-layout column-layout_12">
+                <p class="ig-typography__body-2 text">
+                  Evaluate tier economics based on anticipated seat growth. We contrast standard Monthly Billing against our 20% Annual Discount incentives, bundled support tiers, and Free Trial sandbox migration paths.
+                </p>
+              </div>
+            </igx-expansion-panel-body>
+            <igx-expansion-panel-header>
+              <igx-expansion-panel-title>4. Seat Count Scaling, Monthly Billing vs Annual Discount Models</igx-expansion-panel-title>
+              <igx-expansion-panel-description>5 Minutes • Commercial Structuring &amp; ROI Modeling</igx-expansion-panel-description>
+            </igx-expansion-panel-header>
+          </igx-expansion-panel>
+        </igx-accordion>
+      </div>
+      <igx-dialog [closeOnOutsideSelect]="true" #instantEnterpriseCalendarBooking class="instant-enterprise-calendar-booking">
+        <igx-dialog-title>
+          Instant Enterprise Calendar Booking
+        </igx-dialog-title>
+        <ng-container>
+          <div class="column-layout column-layout_13">
+            <p class="ig-typography__body-2 text">
+              Lock in a dedicated 45-minute technical briefing directly with a Lead Enterprise Solutions Architect.
+            </p>
+            <igx-date-picker placeholder="Select consultation date" required="true" type="border" class="preferred-meeting-date">
+              <label igxLabel>Preferred Meeting Date</label>
+            </igx-date-picker>
+            <igx-select type="border" placeholder="Select preferred hour" required="true" class="user-input">
+              <igx-select-item value="09:00 - 09:45 AM">
+                09:00 - 09:45 AM
+              </igx-select-item>
+              <igx-select-item value="11:00 - 11:45 AM">
+                11:00 - 11:45 AM
+              </igx-select-item>
+              <igx-select-item value="02:00 - 02:45 PM">
+                02:00 - 02:45 PM
+              </igx-select-item>
+              <igx-select-item value="04:00 - 04:45 PM">
+                04:00 - 04:45 PM
+              </igx-select-item>
+              <label igxLabel>Target Time Slot</label>
+            </igx-select>
+            <igx-select type="border" placeholder="Select operational timezone" required="true" class="user-input">
+              <igx-select-item value="America/Los_Angeles (PST/PDT)">
+                America/Los_Angeles (PST/PDT)
+              </igx-select-item>
+              <igx-select-item value="America/New_York (EST/EDT)">
+                America/New_York (EST/EDT)
+              </igx-select-item>
+              <igx-select-item value="Europe/London (GMT/BST)">
+                Europe/London (GMT/BST)
+              </igx-select-item>
+              <igx-select-item value="Asia/Tokyo (JST)">
+                Asia/Tokyo (JST)
+              </igx-select-item>
+              <label igxLabel>Timezone Preference</label>
+            </igx-select>
+          </div>
+        </ng-container>
+        <igx-dialog-actions>
+          <button igxButton="flat" type="button" (click)="instantEnterpriseCalendarBooking.toggle()" class="cancel">
+            Cancel
+          </button>
+          <button igxButton="contained" type="button" (click)="instantEnterpriseCalendarBooking.toggle()" class="confirm-reservation">
+            Confirm Reservation
+          </button>
+        </igx-dialog-actions>
+      </igx-dialog>
+      <igx-snackbar actionText="Dismiss" [displayTime]="5000" (clicked)="snackbar.toggle()" #snackbar class="snackbar">
+        Demonstration inquiry submitted. An enterprise solution architect will confirm within 2 business hours.
+      </igx-snackbar>
+    </div>
+  </div>
+</div>
